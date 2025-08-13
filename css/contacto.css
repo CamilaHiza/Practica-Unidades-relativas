@@ -1,0 +1,65 @@
+.contacto-info {
+    max-width: 800px;
+    margin: auto;
+    background-color: #F6E6D1;
+    padding: 2em;
+    border-radius: 1em;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.btn-llamada {
+    display: inline-block;
+    margin: 1em 0;
+    padding: 0.8em 1.5em;
+    background-color: #A9745B;
+    color: white;
+    font-size: 1.2rem;
+    border-radius: 0.5em;
+    text-decoration: none;
+}
+
+.btn-llamada:hover {
+    background-color: #6F4E37;
+}
+
+.mapa {
+    margin-top: 2em;
+}
+
+.formulario-contacto {
+    max-width: 600px;
+    margin: 3em auto;
+    background-color: #F6E6D1;
+    padding: 2em;
+    border-radius: 1em;
+}
+
+.formulario-contacto label {
+    display: block;
+    margin-top: 1em;
+    font-size: 1em;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 0.8em;
+    margin-top: 0.5em;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 0.5em;
+    box-sizing: border-box;
+}
+
+.formulario-contacto input[type="submit"] {
+    background-color: #A9745B;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 1em;
+}
+
+.formulario-contacto input[type="submit"]:hover {
+    background-color: #6F4E37;
+}

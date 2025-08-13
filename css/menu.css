@@ -1,0 +1,21 @@
+table {
+   width: 80%; 
+    margin: 0 auto 20px auto; 
+    border-collapse: collapse;
+    display: table;
+}
+
+th, td {
+    border: 1px solid #6F4E37;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #A9745B;
+    color: white;
+}
+
+td {
+    background-color: #F6E6D1;
+}
